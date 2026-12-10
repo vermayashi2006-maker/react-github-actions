@@ -12,7 +12,7 @@ test("renders Code Step By Step heading", () => {
 
   const heading = screen.getByRole("heading", {
     level: 1,
-    name: /aaa/i,
+    name: /code step by step/i,
   });
 
   expect(heading).toBeInTheDocument();
